@@ -8,7 +8,7 @@ import { siteConfig } from "@/content/site"
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://xyza-jenine-debut-invitation.vercel.app/"
 const canonicalUrl = siteUrl.replace(/\/$/, "")
-const eventImagePath = "/desktop-background/debut 2.jpg"
+const eventImagePath = "/desktop-background/debut 4.jpg"
 const eventImageUrl = `${canonicalUrl}${eventImagePath}`
 const eventTitle = `${siteConfig.couple.bride} | Debut 2026`
 const eventDescription = `Celebrate the 18th birthday of ${siteConfig.couple.bride} on ${siteConfig.wedding.date} at ${siteConfig.wedding.venue} in Las Piñas. ${siteConfig.wedding.theme} with heartfelt stories, schedules, and RSVP details.`

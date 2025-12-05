@@ -12,7 +12,9 @@ const desktopImages = [
 ]
 
 const mobileImages = [
-  "/mobile-background/debut 1.jpg",
+  "/mobile-background/debut 5.jpg",
+  "/mobile-background/debut 6.jpg",
+  "/mobile-background/debut 4.jpg",
   "/mobile-background/debut 2.jpg",
   "/mobile-background/debut 3.jpg",
 ]

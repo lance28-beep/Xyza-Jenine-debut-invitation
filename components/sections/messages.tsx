@@ -51,7 +51,7 @@ function MessageForm({ onSuccess, onMessageSent }: MessageFormProps) {
 
     try {
       await fetch(
-        "https://docs.google.com/forms/d/e/1FAIpQLSd0WBdMA7ovgQUP_VlpcLdacOkK124nGDmbMBssoIfCn8MPTA/formResponse",
+        "https://docs.google.com/forms/d/e/1FAIpQLScz1ZFVfSlVDab6CxfYpYgdlyy9MdA0VfBVc1b3qX-_ZIvgtQ/formResponse",
         {
           method: "POST",
           mode: "no-cors",

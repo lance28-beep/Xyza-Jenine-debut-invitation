@@ -120,7 +120,7 @@ export function Entourage() {
       align === "right" ? "text-right" : align === "left" ? "text-left" : "text-center"
     return (
       <h3
-                  className={`${playfair.className} text-xs sm:text-sm md:text-base tracking-[0.45em] uppercase text-[#372847] font-semibold mb-2 sm:mb-3 md:mb-4 ${textAlign} ${className}`}
+                  className={`${playfair.className} text-[10px] sm:text-xs md:text-sm lg:text-base tracking-[0.35em] sm:tracking-[0.45em] uppercase text-[#372847] font-semibold mb-1.5 sm:mb-2 md:mb-3 lg:mb-4 ${textAlign} ${className}`}
       >
         {children}
       </h3>
@@ -141,13 +141,13 @@ export function Entourage() {
     const textAlign =
       align === "right" ? "text-right" : align === "left" ? "text-left" : "text-center"
     return (
-      <div className={`flex flex-col ${containerAlign} justify-center py-1.5 sm:py-2 md:py-2.5 leading-relaxed`}
+      <div className={`flex flex-col ${containerAlign} justify-center py-1 sm:py-1.5 md:py-2 lg:py-2.5 leading-tight sm:leading-relaxed`}
       >
-        <p className={`${inter.className} text-[13px] sm:text-sm md:text-base font-medium text-[#372847] ${textAlign}`}>
+        <p className={`${inter.className} text-[11px] sm:text-[13px] md:text-sm lg:text-base font-medium text-[#372847] ${textAlign}`}>
           {member.Name}
         </p>
         {showRole && member.RoleTitle && (
-          <p className={`${inter.className} text-[10px] sm:text-[11px] md:text-xs font-normal text-[#372847]/70 mt-0.5 leading-snug ${textAlign}`}>
+          <p className={`${inter.className} text-[9px] sm:text-[10px] md:text-[11px] lg:text-xs font-normal text-[#372847]/70 mt-0.5 leading-tight sm:leading-snug ${textAlign}`}>
             {member.RoleTitle}
           </p>
         )}
@@ -173,7 +173,7 @@ export function Entourage() {
         <div className="mb-6 sm:mb-8 md:mb-10 lg:mb-12">
           <SectionTitle>{singleTitle}</SectionTitle>
           <div
-            className={`grid grid-cols-1 min-[350px]:grid-cols-2 gap-x-2 sm:gap-x-4 md:gap-x-6 gap-y-2 sm:gap-y-3 md:gap-y-4 ${centerContent ? "max-w-2xl mx-auto" : ""}`}
+            className={`grid grid-cols-1 min-[350px]:grid-cols-2 gap-x-1.5 sm:gap-x-2 md:gap-x-4 lg:gap-x-6 gap-y-1.5 sm:gap-y-2 md:gap-y-3 lg:gap-y-4 ${centerContent ? "max-w-2xl mx-auto" : ""}`}
           >
             {children}
           </div>
@@ -183,14 +183,14 @@ export function Entourage() {
 
     return (
       <div className="mb-6 sm:mb-8 md:mb-10 lg:mb-12">
-        <div className="grid grid-cols-1 min-[350px]:grid-cols-2 gap-x-2 sm:gap-x-4 md:gap-x-6 mb-3 sm:mb-4">
+        <div className="grid grid-cols-1 min-[350px]:grid-cols-2 gap-x-2 sm:gap-x-4 md:gap-x-6 mb-2 sm:mb-3 md:mb-4">
           {leftTitle && (
-            <SectionTitle align="right" className="pr-3 sm:pr-4 md:pr-6">
+            <SectionTitle align="right" className="pr-2 sm:pr-3 md:pr-4 lg:pr-6">
               {leftTitle}
             </SectionTitle>
           )}
           {rightTitle && (
-            <SectionTitle align="left" className="pl-3 sm:pl-4 md:pl-6">
+            <SectionTitle align="left" className="pl-2 sm:pl-3 md:pl-4 lg:pl-6">
               {rightTitle}
             </SectionTitle>
           )}
@@ -312,11 +312,11 @@ export function Entourage() {
                         <TwoColumnLayout leftTitle="Fathers" rightTitle="Mothers">
                           {Array.from({ length: maxLen }).map((_, idx) => (
                             <React.Fragment key={`parents-row-${idx}`}>
-                              <div className="px-3 sm:px-4 md:px-6">
-                                {left[idx] ? <NameItem member={left[idx]} align="right" /> : <div className="py-2" />}
+                              <div className="px-2 sm:px-3 md:px-4 lg:px-6">
+                                {left[idx] ? <NameItem member={left[idx]} align="right" /> : <div className="py-1 sm:py-2" />}
                               </div>
-                              <div className="px-3 sm:px-4 md:px-6">
-                                {right[idx] ? <NameItem member={right[idx]} align="left" /> : <div className="py-2" />}
+                              <div className="px-2 sm:px-3 md:px-4 lg:px-6">
+                                {right[idx] ? <NameItem member={right[idx]} align="left" /> : <div className="py-1 sm:py-2" />}
                               </div>
                             </React.Fragment>
                           ))}
@@ -336,18 +336,18 @@ export function Entourage() {
                         <TwoColumnLayout leftTitle="Honored Pair" rightTitle="Her Court">
                           {Array.from({ length: maxLen }).map((_, idx) => (
                             <React.Fragment key={`court-row-${idx}`}>
-                              <div className="px-3 sm:px-4 md:px-6">
+                              <div className="px-2 sm:px-3 md:px-4 lg:px-6">
                                 {leftMembers[idx] ? (
                                   <NameItem member={leftMembers[idx]} align="right" />
                                 ) : (
-                                  <div className="py-2" />
+                                  <div className="py-1 sm:py-2" />
                                 )}
                               </div>
-                              <div className="px-3 sm:px-4 md:px-6">
+                              <div className="px-2 sm:px-3 md:px-4 lg:px-6">
                                 {rightMembers[idx] ? (
                                   <NameItem member={rightMembers[idx]} align="left" />
                                 ) : (
-                                  <div className="py-2" />
+                                  <div className="py-1 sm:py-2" />
                                 )}
                               </div>
                             </React.Fragment>
@@ -369,11 +369,11 @@ export function Entourage() {
                         <TwoColumnLayout leftTitle="Circle A" rightTitle="Circle B">
                           {Array.from({ length: maxLen }).map((_, idx) => (
                             <React.Fragment key={`circle-row-${idx}`}>
-                              <div className="px-3 sm:px-4 md:px-6">
-                                {left[idx] ? <NameItem member={left[idx]} align="right" /> : <div className="py-2" />}
+                              <div className="px-2 sm:px-3 md:px-4 lg:px-6">
+                                {left[idx] ? <NameItem member={left[idx]} align="right" /> : <div className="py-1 sm:py-2" />}
                               </div>
-                              <div className="px-3 sm:px-4 md:px-6">
-                                {right[idx] ? <NameItem member={right[idx]} align="left" /> : <div className="py-2" />}
+                              <div className="px-2 sm:px-3 md:px-4 lg:px-6">
+                                {right[idx] ? <NameItem member={right[idx]} align="left" /> : <div className="py-1 sm:py-2" />}
                               </div>
                             </React.Fragment>
                           ))}
@@ -394,11 +394,11 @@ export function Entourage() {
                         <TwoColumnLayout leftTitle="Special Sponsors A" rightTitle="Special Sponsors B">
                           {Array.from({ length: maxLen }).map((_, idx) => (
                             <React.Fragment key={`sponsors-row-${idx}`}>
-                              <div className="px-3 sm:px-4 md:px-6">
-                                {left[idx] ? <NameItem member={left[idx]} align="right" /> : <div className="py-2" />}
+                              <div className="px-2 sm:px-3 md:px-4 lg:px-6">
+                                {left[idx] ? <NameItem member={left[idx]} align="right" /> : <div className="py-1 sm:py-2" />}
                               </div>
-                              <div className="px-3 sm:px-4 md:px-6">
-                                {right[idx] ? <NameItem member={right[idx]} align="left" /> : <div className="py-2" />}
+                              <div className="px-2 sm:px-3 md:px-4 lg:px-6">
+                                {right[idx] ? <NameItem member={right[idx]} align="left" /> : <div className="py-1 sm:py-2" />}
                               </div>
                             </React.Fragment>
                           ))}
@@ -423,7 +423,7 @@ export function Entourage() {
                           if (singleColumn.has(category) || members.length <= 2) {
                             return (
                               <div className="col-span-full">
-                                <div className="max-w-sm mx-auto flex flex-col items-center gap-2.5">
+                                <div className="max-w-sm mx-auto flex flex-col items-center gap-1.5 sm:gap-2 md:gap-2.5">
                                   {members.map((member, idx) => (
                                     <NameItem
                                       key={`${category}-${idx}-${member.Name}`}
@@ -442,11 +442,11 @@ export function Entourage() {
                           const maxLen = Math.max(left.length, right.length)
                           return Array.from({ length: maxLen }).map((_, idx) => (
                             <React.Fragment key={`${category}-row-${idx}`}>
-                              <div className="px-3 sm:px-4 md:px-6">
-                                {left[idx] ? <NameItem member={left[idx]} align="right" /> : <div className="py-2" />}
+                              <div className="px-2 sm:px-3 md:px-4 lg:px-6">
+                                {left[idx] ? <NameItem member={left[idx]} align="right" /> : <div className="py-1 sm:py-2" />}
                               </div>
-                              <div className="px-3 sm:px-4 md:px-6">
-                                {right[idx] ? <NameItem member={right[idx]} align="left" /> : <div className="py-2" />}
+                              <div className="px-2 sm:px-3 md:px-4 lg:px-6">
+                                {right[idx] ? <NameItem member={right[idx]} align="left" /> : <div className="py-1 sm:py-2" />}
                               </div>
                             </React.Fragment>
                           ))
@@ -471,7 +471,7 @@ export function Entourage() {
                             if (members.length <= 2) {
                               return (
                                 <div className="col-span-full">
-                                  <div className="max-w-sm mx-auto flex flex-col items-center gap-2.5">
+                                  <div className="max-w-sm mx-auto flex flex-col items-center gap-1.5 sm:gap-2 md:gap-2.5">
                                     {members.map((member, idx) => (
                                       <NameItem
                                         key={`${category}-${idx}-${member.Name}`}
@@ -489,11 +489,11 @@ export function Entourage() {
                             const maxLen = Math.max(left.length, right.length)
                             return Array.from({ length: maxLen }).map((_, idx) => (
                               <React.Fragment key={`${category}-row-${idx}`}>
-                                <div className="px-3 sm:px-4 md:px-6">
-                                  {left[idx] ? <NameItem member={left[idx]} align="right" /> : <div className="py-2" />}
+                                <div className="px-2 sm:px-3 md:px-4 lg:px-6">
+                                  {left[idx] ? <NameItem member={left[idx]} align="right" /> : <div className="py-1 sm:py-2" />}
                                 </div>
-                                <div className="px-3 sm:px-4 md:px-6">
-                                  {right[idx] ? <NameItem member={right[idx]} align="left" /> : <div className="py-2" />}
+                                <div className="px-2 sm:px-3 md:px-4 lg:px-6">
+                                  {right[idx] ? <NameItem member={right[idx]} align="left" /> : <div className="py-1 sm:py-2" />}
                                 </div>
                               </React.Fragment>
                             ))

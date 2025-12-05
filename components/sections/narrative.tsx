@@ -163,6 +163,9 @@ export function Narrative() {
                     { id: 1, img: "/desktop-background/debut 3.jpg" },
                     { id: 2, img: "/desktop-background/debut 2.jpg" },
                     { id: 3, img: "/desktop-background/debut 1.jpg" },
+                    { id: 4, img: "/desktop-background/debut 4.jpg" },
+                    { id: 5, img: "/desktop-background/debut 5.jpg" },
+                    { id: 6, img: "/desktop-background/debut 6.jpg" },
 
 
                   ]}
